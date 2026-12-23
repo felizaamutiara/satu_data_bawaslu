@@ -1,0 +1,6 @@
+{
+    "require": {
+        "phpoffice/phpspreadsheet": "^5.13",
+        "google/apiclient": "^2.20"
+    }
+}

@@ -1,0 +1,19 @@
+
+# Dependensi Composer
+/vendor/
+
+# Konfigurasi rahasia
+/config/google_config.php
+.env
+.env.*
+
+# File upload dan data lokal
+/uploads/*
+!/uploads/.gitkeep
+
+# File sementara
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+/buat_admin.php
